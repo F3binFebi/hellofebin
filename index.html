@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Dashboard Concept</title>
+    <!-- Google Fonts requested by the UI theme -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Dashboard Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css?v=3.0">
+</head>
+<body>
+
+    <!-- Radial Decorative Lighting Background -->
+    <div class="glow-layer">
+        <div class="radial-mesh mesh-one"></div>
+        <div class="radial-mesh mesh-two"></div>
+    </div>
+
+    <!-- Layout Container (Sidebar + Main panel configuration) -->
+    <div class="app-interface-wrapper">
+        
+        <!-- Left Sticky Sidebar Panel -->
+        <aside class="sidebar-navigation">
+            <div class="branding-area">
+                <div class="brand-glyph"></div>
+                <span class="brand-text">AESTHETE</span>
+            </div>
+            
+            <nav class="sidebar-menu">
+                <a href="#" class="menu-item active-link">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Overview</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-folder-open"></i>
+                    <span>Projects</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-sliders"></i>
+                    <span>Services</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-address-book"></i>
+                    <span>Contact</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer-profile">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80" alt="User Profile" class="profile-avatar">
+                <div class="profile-meta">
+                    <h4>Alex Rivers</h4>
+                    <p>UI/UX Designer</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Dynamic Content Feed -->
+        <main class="viewport-main-content">
+            
+            <!-- Context Header Bar -->
+            <header class="content-top-header">
+                <div class="greeting-message">
+                    <h1>Welcome Back, Alex</h1>
+                    <p>Here is an update on your creative workspace assets today.</p>
+                </div>
+                <div class="header-action-utilities">
+                    <button class="util-icon-btn"><i class="fa-regular fa-bell"></i></button>
+                    <a href="#" class="primary-accent-cta">Deploy Dynamic View</a>
+                </div>
+            </header>
+
+            <!-- Metrics Statistics Rows -->
+            <section class="statistics-bento-strip">
+                <div class="metric-glass-card">
+                    <span class="metric-caption">Active Cases</span>
+                    <h2 class="metric-value text-glow-cyan">14</h2>
+                    <div class="metric-trend-badge positive-trend">
+                        <i class="fa-solid fa-arrow-trend-up"></i> +12% this week
+                    </div>
+                </div>
+                <div class="metric-glass-card">
+                    <span class="metric-caption">Completed Nodes</span>
+                    <h2 class="metric-value text-glow-purple">148</h2>
+                    <div class="metric-trend-badge positive-trend">
+                        <i class="fa-solid fa-arrow-trend-up"></i> +4.3% total
+                    </div>
+                </div>
+                <div class="metric-glass-card">
+                    <span class="metric-caption">Client Retention</span>
+                    <h2 class="metric-value text-glow-pink">98.4%</h2>
+                    <div class="metric-trend-badge steady-trend">
+                        <i class="fa-solid fa-minus"></i> Stable baseline
+                    </div>
+                </div>
+            </section>
+
+            <!-- Main Showcase Grid Section -->
+            <section class="showcase-workspace-layout">
+                <div class="showcase-grid-header">
+                    <h2>Creative Portfolio & Index Components</h2>
+                    <p>Select an individual layout element to access background settings and logic arrays.</p>
+                </div>
+
+                <div class="asymmetric-bento-grid">
+                    
+                    <!-- Card Element 1 -->
+                    <div class="bento-interactive-module">
+                        <div class="module-status-header">
+                            <span class="status-pill status-ready">Active Module</span>
+                            <span class="time-stamp">Updated 2h ago</span>
+                        </div>
+                        <div class="module-body-text">
+                            <h3>Neuromorphic Interface Engine</h3>
+                            <p>An experimental dark application frame emphasizing deep blur fields, adaptive layouts, and high-contrast color arrays.</p>
+                        </div>
+                        <div class="module-footer-tags">
+                            <div class="tag-pill-container">
+                                <span>Figma Design</span>
+                                <span>CSS Variables</span>
+                                <span>React Flow</span>
+                            </div>
+                            <i class="fa-solid fa-arrow-up-right-from-square navigation-arrow-trigger"></i>
+                        </div>
+                    </div>
+
+                    <!-- Card Element 2 -->
+                    <div class="bento-interactive-module module-locked">
+                        <div class="module-status-header">
+                            <span class="status-pill status-hold">In Pipeline</span>
+                            <span class="time-stamp">Scheduled</span>
+                        </div>
+                        <div class="module-body-text">
+                            <h3>Asymmetric Layout Grid System</h3>
+                            <p>A production framework specializing in complex variable aspect ratios and screen size normalization algorithms.</p>
+                        </div>
+                        <div class="module-footer-tags">
+                            <div class="tag-pill-container">
+                                <span>CSS Grid</span>
+                                <span>HTML Semantic Layout</span>
+                            </div>
+                            <i class="fa-solid fa-lock navigation-arrow-trigger"></i>
+                        </div>
+                    </div>
+
+                    <!-- Card Element 3 -->
+                    <div class="bento-interactive-module module-locked">
+                        <div class="module-status-header">
+                            <span class="status-pill status-hold">Draft Phase</span>
+                            <span class="time-stamp">Archived</span>
+                        </div>
+                        <div class="module-body-text">
+                            <h3>Micro-Interaction Shader Pipeline</h3>
+                            <p>WebGL components rendering performance-focused cursor physics and real-time element displacement dynamics.</p>
+                        </div>
+                        <div class="module-footer-tags">
+                            <div class="tag-pill-container">
+                                <span>GLSL Shaders</span>
+                                <span>Web Graphics API</span>
+                            </div>
+                            <i class="fa-solid fa-lock navigation-arrow-trigger"></i>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+</body>
+</html>
